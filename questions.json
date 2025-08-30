@@ -1,0 +1,67 @@
+{
+  "heading": "Factors and Multiples",
+  "topics": [
+    {
+      "heading": "Factors and Multiples",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which of the following has the most factors?",
+    "options": [
+      { "text": "28" },
+      { "text": "33" },
+      { "text": "40" },
+      { "text": "45" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Which of the following are the factors of 60?",
+    "options": [
+      { "text": "1, 2, 4, 5, 10, 30, 60" },
+      { "text": "1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60" },
+      { "text": "2, 4, 6, 10, 20, 60" },
+      { "text": "1, 2, 3, 6, 10, 30, 60" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Which number is a multiple of 5 but NOT a multiple of 2?",
+    "options": [
+      { "text": "10" },
+      { "text": "25" },
+      { "text": "20" },
+      { "text": "40" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Which of the following is a multiple of both 9 and 12?",
+    "options": [
+      { "text": "18" },
+      { "text": "24" },
+      { "text": "36" },
+      { "text": "48" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Which of the following is greatest?",
+    "options": [
+      { "text": "2nd multiple of 16" },
+      { "text": "3rd multiple of 14" },
+      { "text": "4th multiple of 12" },
+      { "text": "5th multiple of 11" }
+    ],
+    "answer": 3
+  }
+]
+
+      
+    }
+  ]
+}
